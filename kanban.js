@@ -2,10 +2,10 @@
 import {
   state, on, $, $$, esc, COLUMNS, PRIORITY, colName, partner, avatar, fmtMoney, fmtDate, fmtRel,
   deadlineChip, clientName, lastEdit, fmtDateTime, modal, confirmDlg, toast, Sound, icon, rich, segBtns, segVal, tagInput, fmtBytes, fileKind, kindIcon
-} from '../core.js';
-import { PARTNERS } from '../config.js';
-import { postSystem } from '../comms.js';
-import { burst } from '../fx.js';
+} from './core.js';
+import { PARTNERS } from './config.js';
+import { postSystem } from './comms.js';
+import { burst } from './fx.js';
 import { uploadFiles, previewFile, downloadFile } from './transfer.js';
 
 export const deps = ['projects', 'clients', 'files'];

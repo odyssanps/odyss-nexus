@@ -6,14 +6,14 @@ import { state, on, emit, $, $$, esc, icon, Sound, toast, avatar, VIEW_LABELS, m
 import { initBackground } from './fx.js';
 import { initComms, toggleChat } from './comms.js';
 import { initPalette, openPalette } from './palette.js';
-import { uploadFiles } from './views/transfer.js';
-import * as nexus from './views/nexus.js';
-import * as kanban from './views/kanban.js';
-import * as transfer from './views/transfer.js';
-import * as lab from './views/lab.js';
-import * as crm from './views/crm.js';
-import * as vault from './views/vault.js';
-import * as audit from './views/audit.js';
+import { uploadFiles } from './transfer.js';
+import * as nexus from './nexus.js';
+import * as kanban from './kanban.js';
+import * as transfer from './transfer.js';
+import * as lab from './lab.js';
+import * as crm from './crm.js';
+import * as vault from './vault.js';
+import * as audit from './audit-view.js';
 import { postSystem } from './comms.js';
 
 const VIEWS = { nexus, kanban, transfer, lab, crm, vault, audit };

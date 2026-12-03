@@ -22,7 +22,7 @@ export const BRAND = {
   // A logo é a MESMA do site odyss.com.br: texto "ODYSS" em Chakra Petch, S com metade dourada,
   // "// FERRAMENTAS DIGITAIS" embaixo e glitch ciano/magenta. Feita em HTML+CSS (ver .logo em style.css).
   sub: "Ferramentas Digitais",
-  icon: "assets/odyss-icon-512.png"
+  icon: "odyss-icon-512.png"
 };
 
 // Login é feito pelo NOME (ex.: "Daniel Santos") + senha. O primeiro nome sozinho também funciona. O e-mail é usado só por baixo dos panos pelo Firebase

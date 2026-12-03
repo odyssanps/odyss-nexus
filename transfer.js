@@ -2,9 +2,9 @@
 import {
   state, $, esc, icon, uid, toast, Sound, modal, confirmDlg, partner, avatar, fmtBytes, fmtDateTime,
   fileKind, KIND_LABEL, kindIcon, canTextPreview, langOf, hl, projectName, segBtns
-} from '../core.js';
-import { PARTNERS } from '../config.js';
-import { postSystem } from '../comms.js';
+} from './core.js';
+import { PARTNERS } from './config.js';
+import { postSystem } from './comms.js';
 
 export const deps = ['files', 'projects'];
 let root;

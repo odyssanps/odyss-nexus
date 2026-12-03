@@ -1,6 +1,6 @@
 /* MÓDULO 5a — CRM de Empresas, Clientes & Parceiros */
-import { state, $, esc, icon, modal, confirmDlg, toast, Sound, segBtns, segVal, store, fmtMoney, colName, COLUMNS, lastEdit, fmtDateTime, partner } from '../core.js';
-import { postSystem } from '../comms.js';
+import { state, $, esc, icon, modal, confirmDlg, toast, Sound, segBtns, segVal, store, fmtMoney, colName, COLUMNS, lastEdit, fmtDateTime, partner } from './core.js';
+import { postSystem } from './comms.js';
 import { openProject } from './kanban.js';
 
 export const deps = ['clients', 'projects', 'vault'];

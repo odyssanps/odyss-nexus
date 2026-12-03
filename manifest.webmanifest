@@ -6,7 +6,7 @@
   "background_color": "#04060c",
   "theme_color": "#04060c",
   "icons": [
-    { "src": "assets/odyss-icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/odyss-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    { "src": "odyss-icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "odyss-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }

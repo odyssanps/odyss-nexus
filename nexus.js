@@ -1,9 +1,9 @@
 /* NEXUS — painel de comando (visão geral em tempo real) */
-import { state, $, esc, icon, TZ, kpis, fmtMoney, fmtBytes, daysLeft, deadlineChip, clientName, avatar, COLUMNS, fmtRel, presenceOf, other, partner, VIEW_LABELS, debounce } from '../core.js';
-import { PARTNERS, BRAND } from '../config.js';
+import { state, $, esc, icon, TZ, kpis, fmtMoney, fmtBytes, daysLeft, deadlineChip, clientName, avatar, COLUMNS, fmtRel, presenceOf, other, partner, VIEW_LABELS, debounce } from './core.js';
+import { PARTNERS, BRAND } from './config.js';
 import { openProject } from './kanban.js';
 import { previewFile } from './transfer.js';
-import { toggleChat } from '../comms.js';
+import { toggleChat } from './comms.js';
 
 export const deps = ['projects', 'ideas', 'messages', 'presence', 'meta', 'files', 'clients'];
 let root, clockT;

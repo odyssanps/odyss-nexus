@@ -1,8 +1,8 @@
 /* MÓDULO 4 — Laboratório de Ideias (R&D Incubator) */
-import { state, $, esc, icon, modal, confirmDlg, toast, Sound, avatar, ideaStatus, IDEA_STATUS, segBtns, segVal, fmtRel, partner, lastEdit } from '../core.js';
-import { PARTNERS } from '../config.js';
-import { postSystem } from '../comms.js';
-import { burst } from '../fx.js';
+import { state, $, esc, icon, modal, confirmDlg, toast, Sound, avatar, ideaStatus, IDEA_STATUS, segBtns, segVal, fmtRel, partner, lastEdit } from './core.js';
+import { PARTNERS } from './config.js';
+import { postSystem } from './comms.js';
+import { burst } from './fx.js';
 import { openProject } from './kanban.js';
 
 export const deps = ['ideas'];

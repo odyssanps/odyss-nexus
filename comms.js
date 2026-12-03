@@ -1,7 +1,7 @@
 /* MÓDULO 3 — Comms Link: chat privado em tempo real */
 import { state, on, $, esc, TZ, rich, partner, other, avatar, fmtTime, fmtRel, Sound, toast, icon, presenceOf, VIEW_LABELS } from './core.js';
-import { openProject } from './views/kanban.js';
-import { previewFile, uploadFiles } from './views/transfer.js';
+import { openProject } from './kanban.js';
+import { previewFile, uploadFiles } from './transfer.js';
 
 let lastTs = 0, first = true, unread = 0, lastTypingSent = 0, askedNotif = false;
 const QUICK = ['👍 Fechado', '🚀 Deploy feito', '👀 Revisa meu PR?', '📞 Call em 5 min?', '✅ Homologado', '🔥 Bug em produção!'];
@@ -123,7 +123,7 @@ function renderMessages() {
   }
   if (document.hidden && 'Notification' in window && Notification.permission === 'granted') {
     const m = fresh.at(-1);
-    try { new Notification(m.type === 'system' ? 'ODYSS NEXUS' : partner(m.by).name, { body: m.text.slice(0, 180), icon: 'assets/odyss-icon-192.png', tag: 'nexus' }); } catch {}
+    try { new Notification(m.type === 'system' ? 'ODYSS NEXUS' : partner(m.by).name, { body: m.text.slice(0, 180), icon: 'odyss-icon-192.png', tag: 'nexus' }); } catch {}
   }
 }
 

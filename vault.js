@@ -1,8 +1,8 @@
 /* MÓDULO 5b — Cofre de Acessos por Projeto (criptografado no navegador) */
-import { state, $, esc, icon, modal, confirmDlg, toast, Sound, copyText, projectName, clientName, fmtRel, partner, codeBlock, lastEdit, fmtDateTime } from '../core.js';
-import { VAULT_AUTOLOCK_MIN } from '../config.js';
-import { deriveKey, encrypt, decrypt, newSalt, strongPassword } from '../crypto.js';
-import { postSystem } from '../comms.js';
+import { state, $, esc, icon, modal, confirmDlg, toast, Sound, copyText, projectName, clientName, fmtRel, partner, codeBlock, lastEdit, fmtDateTime } from './core.js';
+import { VAULT_AUTOLOCK_MIN } from './config.js';
+import { deriveKey, encrypt, decrypt, newSalt, strongPassword } from './crypto.js';
+import { postSystem } from './comms.js';
 
 export const deps = ['vault', 'projects', 'meta'];
 const ENVS = ['Produção', 'Homologação', 'Desenvolvimento', 'Repositório Git', 'Servidor / SSH', 'Banco de Dados', 'Painel / Admin', 'API / Integração', 'Outro'];

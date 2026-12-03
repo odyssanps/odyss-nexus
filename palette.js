@@ -1,11 +1,11 @@
 /* Busca global / Command Palette (Ctrl+K) */
 import { state, esc, icon, Sound, modalStack, clientName, colName, fmtBytes, VIEW_LABELS, partner, ideaStatus, IDEA_STATUS } from './core.js';
-import { openProject } from './views/kanban.js';
-import { previewFile } from './views/transfer.js';
-import { openIdea } from './views/lab.js';
-import { openClient } from './views/crm.js';
+import { openProject } from './kanban.js';
+import { previewFile } from './transfer.js';
+import { openIdea } from './lab.js';
+import { openClient } from './crm.js';
 import { toggleChat } from './comms.js';
-import { changePasswordDialog } from './views/audit.js';
+import { changePasswordDialog } from './audit-view.js';
 
 let ctx;
 export function initPalette(c) { ctx = c; }
